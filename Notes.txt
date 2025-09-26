@@ -1,0 +1,51 @@
+npm create vite --> Creating a react folder
+follow all the instructions
+npm run dev to run the website
+
+⚠️ Hooks -->
+    Type of function having superpowers like, changing the state of a variable.
+    variables are created using "usestate" snippet --> usf
+    const [name, setname] = setState()
+            👆     👆
+         variable   used to set
+                    variable value
+
+⚠️ Fragments --> 
+    just for wrapping the data up, as the return function can send only one tag.
+    <>
+        <h1>Hello</h1>
+        <h2>Hiyaa</h2>
+    </>
+
+⚠️ Component filename should always start with capital letter.
+
+⚠️ Integrating APIs (axios)
+    npm i axios to install the axios.
+    await axios.get('https://blabla.com'); as the responses come in the form of promises.
+
+⚠️ UseEffect Hook
+    Used to run a function when the component mounts. (khud se function run karna)
+    import { useEffect } from 'react';
+    useEffect(() => {
+        // code to run on mount
+    }, []); // empty array means it runs only once when the component mounts.
+
+⚠️ React Router
+    npm i react-router-dom to install the react router.
+    import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+    <Router>
+        <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+        </Routes>   
+    </Router>
+
+⚠️ Context APIs
+    THEY are used to centralise the data, as the props can also be send in heirarchial manner due to which
+    this is an advantage over it.
+
+
+
+
+
+    
