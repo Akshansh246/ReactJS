@@ -112,7 +112,7 @@ const App = () => {
                     {error && (
                         <div className='bg-[#1c1a1fce] p-3 text-white text-xl absolute top-5 right-5 rounded-xl'>{error}</div>
                     )}
-                    <button  type="submit" className='text-white bg bg-[#43313077] rounded px-10 py-2 text-xl hover:bg-[#C78A82] mt-7'>Submit</button>
+                    <button  type="submit" className='text-white bg-[#43313077] rounded px-10 py-2 text-xl hover:bg-[#C78A82] mt-7'>Submit</button>
                 </form>
             </div>
         </div>

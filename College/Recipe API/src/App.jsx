@@ -18,9 +18,30 @@ const App = () => {
         })
         setapiData(newArr)
     }
+    function Ascend(){
+        let Data1 = [...apiData].sort((a,b)=>{
+            return a.rating - b.rating
+        })
+        setapiData(Data1)
+    }
+    function Descend(){
+        let Data2 = [...apiData].sort((a,b)=>{
+            return b.rating - a.rating
+        })
+        setapiData(Data2)
+    }
+    function handleSortedArray(sortedArr){
+        setapiData(sortedArr)
+    }
     return (
         <div>
-            <Navbar/>
+            <Navbar array={apiData} onSort={handleSortedArray}/>
+            <button className='bg-yellow-500 rounded-full absolute top-25 right-5 text-6xl font-bold px-5 py-1 cursor-pointer'
+            onClick={Ascend}
+            >↑</button> 
+            <button className='bg-yellow-500 rounded-full absolute top-25 right-25 text-6xl font-bold px-5 py-1 cursor-pointer'
+            onClick={Descend}
+            >↓</button>
             <div className='w-full flex-wrap pt-20'>
                 {apiData.map((a, index)=>(
                     <div className='text-black inline-block m-3 bg-white rounded-2xl p-5' >
