@@ -1,1 +1,19 @@
 @import "tailwindcss";
+@font-face {
+    font-family: ndot;
+    src: url(../public/Ndot-55.otf);
+}
+
+#head{
+    font-family: ndot;
+    font-weight: 100;
+}
+
+::-webkit-scrollbar{
+    background-color: black;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: rgba(255, 255, 0, 0.669);
+    border-radius: 20px;
+}
